@@ -1,0 +1,92 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f4f4f4;
+    }
+
+    .datepicker-container {
+      position: relative;
+      width: 300px;
+    }
+
+    .date-input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      outline: none;
+      cursor: pointer;
+      background: white;
+    }
+
+    .calendar {
+      margin-top: 10px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      padding: 20px;
+    }
+
+    .calendar-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .calendar-header h3 {
+      font-size: 18px;
+      color: #333;
+    }
+
+    .nav-btn {
+      background: #eee;
+      border: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .days,
+    .dates {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      text-align: center;
+      gap: 10px;
+    }
+
+    .days div {
+      font-weight: bold;
+      color: #666;
+    }
+
+    .dates div {
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .dates div:hover {
+      background: #e0e0e0;
+    }
+
+    .inactive {
+      color: #bbb;
+    }
+
+    .active {
+      background: #007bff;
+      color: white;
+    }
